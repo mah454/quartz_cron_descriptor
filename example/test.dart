@@ -1,0 +1,14 @@
+import 'package:quartz_cron_descriptor/cron_expression_descriptor.dart';
+import 'package:quartz_cron_descriptor/src/calendar_type.dart';
+
+void main() {
+  final descriptor = QuartzCronDescriptor(calendarType: CalendarType.jalali);
+
+  print(descriptor.describe('* * * * * *'));
+  print(descriptor.describe('0 50 22 * 2 ?'));
+  print(descriptor.describe('0 50 22 * * ?'));
+  print(descriptor.describe('0 0 0 L * ?'));
+  print(descriptor.describe('0 */5 * * * ?'));
+  print(descriptor.describe('0 0 12 ? * MON-FRI'));
+  print(descriptor.describe('0 0 12 ? * 6#3'));
+}

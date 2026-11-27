@@ -1,1 +1,1 @@
-export 'src/cron_expression_descriptor.dart';
+export 'src/quartz_cron_descriptor.dart';
