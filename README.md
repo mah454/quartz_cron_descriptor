@@ -64,7 +64,7 @@ dependencies:
 Import the package:
 
 ```dart
-import 'package:cron_expression_descriptor/cron_expression_descriptor.dart';
+import 'package:quartz_cron_descriptor/quartz_cron_descriptor.dart';
 ```
 
 ### Gregorian Calendar

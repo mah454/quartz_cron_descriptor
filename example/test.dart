@@ -1,4 +1,4 @@
-import 'package:quartz_cron_descriptor/cron_expression_descriptor.dart';
+import 'package:quartz_cron_descriptor/quartz_cron_descriptor.dart';
 import 'package:quartz_cron_descriptor/src/calendar_type.dart';
 
 void main() {
