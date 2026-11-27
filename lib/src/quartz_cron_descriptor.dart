@@ -149,9 +149,38 @@ class QuartzCronDescriptor {
   // --------------------------------------------------
 
   String _describeMonths(String value) {
-    final values = _expand(value, min: 1, max: 12, aliases: monthAliases);
+    if (value.contains(',')) {
+      final values = value.split(',').map((v) {
+        return months[_parseValue(v, monthAliases) - 1];
+      });
 
-    return 'in ${values.map((v) => months[v - 1]).join(', ')}';
+      return 'in ${values.join(', ')}';
+    }
+
+    if (value.contains('-')) {
+      final parts = value.split('-');
+
+      final start = months[_parseValue(parts[0], monthAliases) - 1];
+      final end = months[_parseValue(parts[1], monthAliases) - 1];
+
+      return 'from $start through $end';
+    }
+
+    if (value.startsWith('*/')) {
+      return 'Every ${value.substring(2)} months';
+    }
+
+    if (value.contains('/')) {
+      final parts = value.split('/');
+
+      final start = months[_parseValue(parts[0], monthAliases) - 1];
+
+      return 'Every ${parts[1]} months starting from $start';
+    }
+
+    final month = months[_parseValue(value, monthAliases) - 1];
+
+    return 'in $month';
   }
 
   // --------------------------------------------------
