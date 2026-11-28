@@ -9,7 +9,7 @@ class QuartzCronDescriptor {
 
   static const List<String> gregorianMonths = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
-  static const Map<int, String> jalaliWeekdays = {1: 'Yekshanbe', 2: 'Doshanbe', 3: 'Seshanbe', 4: 'Chaharshanbe', 5: 'Panjshanbe', 6: 'Jome', 7: 'Shanbe'};
+  static const Map<int, String> jalaliWeekdays = {1: 'Shanbe', 2: 'Yekshanbe', 3: 'Doshanbe', 4: 'Seshanbe', 5: 'Chaharshanbe', 6: 'Panjshanbe', 7: 'Jome'};
 
   static const Map<int, String> gregorianWeekdays = {1: 'Sunday', 2: 'Monday', 3: 'Tuesday', 4: 'Wednesday', 5: 'Thursday', 6: 'Friday', 7: 'Saturday'};
 
