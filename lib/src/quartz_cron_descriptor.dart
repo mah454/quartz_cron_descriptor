@@ -193,7 +193,8 @@ class QuartzCronDescriptor {
     }
 
     if (value == 'L') {
-      return 'on the last Saturday of the month';
+      final lastWeekday = calendarType == CalendarType.jalali ? 'Jome' : 'Saturday';
+      return 'on the last $lastWeekday of the month';
     }
 
     if (value.contains('#')) {
